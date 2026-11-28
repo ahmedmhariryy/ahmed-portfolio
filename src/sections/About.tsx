@@ -20,8 +20,8 @@ export default function About() {
 
           <div className="reveal grid grid-cols-2 gap-4 mt-6">
             {[
-              { num: '2.6+', label: 'Years Exp.' },
-              { num: '28++', label: 'GitHub Repos' },
+              { num: '2.7+', label: 'Years Exp.' },
+              { num: '48++', label: 'GitHub Repos' },
               { num: '∞', label: 'Lines of CSS' },
               { num: '100%', label: 'Passion' },
             ].map(s => (
