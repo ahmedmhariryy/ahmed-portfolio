@@ -39,7 +39,7 @@ export default function CV() {
           </div>
 
           <a
-            href="/ahmedelhariry - frontend react.nextjs.pdf"
+            href="/public/ahmedelhariry (frontEnd React & Next.Js).pdf"
             download
             data-hover
             className="btn-clip inline-flex items-center gap-3 bg-accent text-white font-mono text-xs tracking-[0.15em] uppercase px-8 py-4 hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(255,77,0,0.35)] transition-all duration-200"
@@ -50,7 +50,7 @@ export default function CV() {
 
           <div className="mt-8 flex flex-col gap-3">
             <a href="mailto:a7medelhriry1999@gmail.com" className="flex items-center gap-3 font-mono text-xs text-fg/35 hover:text-accent transition-colors duration-200">
-              <Mail size={12} /> a7medelhriry1999@gmail.com
+              <Mail size={12} /> ahmedatttef32@gmail.com
             </a>
             <a href="tel:+201273749157" className="flex items-center gap-3 font-mono text-xs text-fg/35 hover:text-accent transition-colors duration-200">
               <Phone size={12} /> +20 127 374 9157

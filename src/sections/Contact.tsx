@@ -16,7 +16,7 @@ export default function Contact() {
         className="reveal inline-block font-syne font-extrabold text-accent hover:scale-105 transition-transform duration-300 relative group mb-5"
         style={{ fontSize: 'clamp(1.2rem,3vw,2.2rem)' }}
       >
-        a7medelhriry1999@gmail.com
+        ahmedatttef32@gmail.com
         <span className="absolute left-0 -bottom-1 h-[2px] w-full bg-accent origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-400" />
       </a>
 
