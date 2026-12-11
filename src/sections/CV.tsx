@@ -39,7 +39,7 @@ export default function CV() {
           </div>
 
           <a
-            href="/public/ahmedelhariry (frontEnd React & Next.Js).pdf"
+            href="/ahmedelhariry (frontEnd React & Next.Js).pdf"
             download
             data-hover
             className="btn-clip inline-flex items-center gap-3 bg-accent text-white font-mono text-xs tracking-[0.15em] uppercase px-8 py-4 hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(255,77,0,0.35)] transition-all duration-200"
